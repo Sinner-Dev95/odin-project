@@ -1,0 +1,164 @@
+:root{
+    --max-container:1390px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Geist', sans-serif;
+}
+
+.page-wrapper{
+    background-color: #1B2021;
+    height: 100vh;
+}
+
+.container {
+    margin: 0 auto;
+    background-color: #30343F;
+    height: 100vh;
+    max-width: var(--max-container);
+    display: flex;
+    align-items: center;
+    
+}
+
+.image-container{
+    background-image: url(image/generated-image\ \(25\).png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 60%;
+    max-width: 60%;
+    height: 100vh;
+}
+
+
+.logo-container {
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+    background-color: #30343fc9;
+}
+
+.logo-container h1 {
+    color: #EA638C;
+    font-size: clamp(1.5rem, 5vw, 3rem);
+    
+}
+.logo-container img {
+    border-radius: 50px;
+    padding:15px;
+}
+
+
+.content-container {
+    background-color: aliceblue;
+    width: 100%;
+    height: 100vh;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+
+.content-container h2 {
+    max-width: 45ch;
+    padding: 0 2rem;
+    font-weight: 400;
+}
+
+
+.form-container {
+    padding: 2rem;
+    width: 100%;
+    
+
+}
+.form-container form{
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+     flex-wrap: wrap; /* fondamentale! */
+    justify-content: space-between;
+    align-items: start;
+    width: 100%;
+}
+
+.form-container label {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    font-size: 22px;
+    color:rgb(161, 47, 70);
+}
+
+.form-container input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.form-container input:valid {
+    border-color: #4CAF50; /* verde */
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+}
+
+/* Quando l'input è invalido (ma solo dopo che l'utente ha interagito) */
+.form-container input:invalid:not(:placeholder-shown) {
+    border-color: #f44336; /* rosso */
+    box-shadow: 0 0 5px rgba(244, 67, 54, 0.3);
+}
+
+.column-container{
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 
+            0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    padding:1rem;
+    margin-bottom: 1rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 3rem;
+}
+.first-column,
+.second-column {
+    display: flex;
+   
+    min-width: 250px;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+
+
+.button-container button {
+    width: 200px;
+    padding: 0.5rem 4rem;
+    font-size: 1rem;
+    font-weight: 500;
+    font-size: "Geist", sans-serif;
+    background-color: #EA638C;
+    border: none;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+
+
+
+
+
+
+
+

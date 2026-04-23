@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Form Odin</title>
+  </head>
+  <body>
+    <main class="page-wrapper">
+      <div class="container">
+        <div class="image-container">
+          <div class="logo-container">
+            <img
+              src="image/generated-image (26).png"
+              alt=""
+              width="100px"
+              height="100px"
+            />
+            <h1>Odin.</h1>
+          </div>
+        </div>
+        <div class="content-container">
+          <h2>
+           This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up now to get started.
+          </h2>
+          <br>
+          <h2>You know you want to.</h2>
+
+          <div class="form-container">
+            <!-- Inizio form-->
+            <form action="#" method="post">
+
+              <div class="column-container">
+                <!-- Prima Colonna form-->
+              <div class="first-column">
+                <!-- first name -->
+                <label for="first_name">
+                  First Name:
+                  <input
+                    type="text"
+                    name="first_name"
+                    id="first_name"
+                    placeholder="Mario"
+                    required
+                  />
+                </label>
+                <!-- email -->
+                <label for="email">
+                  Email:
+                  <input
+                    type="email"
+                    name="email"
+                    id="email"
+                    placeholder="mariorossi@email.com"
+                    required
+                  />
+                </label>
+                <!-- password-->
+                <label for="password">
+                  Password:
+                  <input
+                    type="password"
+                    minlength="8"
+                    maxlength="50"
+                    pattern="[A-Za-z0-9!@#$%^&*]{8,}"
+                    title="Min 8 caratteri: lettere, numeri o simboli"
+                    name="password"
+                    id="password"
+                    placeholder="*********"
+                    required
+                  />
+                </label>
+              </div>
+
+              <!-- Seconda Colonna form-->
+              <div class="second-column">
+                <!-- last name -->
+                <label for="last_name">
+                  Last Name:
+                  <input
+                    type="text"
+                    name="last_name"
+                    id="last_name"
+                    placeholder="Rossi"
+                    required
+                  />
+                </label>
+                <!-- telephone-->
+                <label for="phone">
+                  Phone Number:
+                  <input
+                    type="tel"
+                    name="phone"
+                    id="phone"
+                    pattern="^(0|3)[0-9]{8,10}$"
+                    placeholder="011 123 456 33"
+                    required
+                  />
+                </label>
+                <!-- Confirm Password-->
+                <label for="confirm-password">
+                  Confirm-Password:
+                  <input
+                    type="password"
+                    minlength="8"
+                    maxlength="50"
+                    pattern="[A-Za-z0-9!@#$%^&*]{8,}"
+                    name="confirm-password"
+                    id="confirm-password"
+                    placeholder="*********"
+                    required
+                  />
+                </label>
+              </div>
+
+              </div>
+              
+              <div class="button-container">
+                <button type="submit">Invia</button>
+                <p>Already have an account? <a href="#">Log-in</a></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
